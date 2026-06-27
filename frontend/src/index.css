@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Optional: Slim scrollbar if you still want to see it */
+.slim-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+.slim-scrollbar::-webkit-scrollbar-thumb {
+  background-color: #374151; /* Gray-700 */
+  border-radius: 10px;
+}
